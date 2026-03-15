@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@keyframes flicker {
+  0%, 100% { transform: scaleX(1) scaleY(1) rotate(-2deg); opacity: 1; }
+  25% { transform: scaleX(0.9) scaleY(1.1) rotate(2deg); opacity: 0.9; }
+  50% { transform: scaleX(1.1) scaleY(0.95) rotate(-1deg); opacity: 1; }
+  75% { transform: scaleX(0.95) scaleY(1.05) rotate(3deg); opacity: 0.85; }
+}
+
+@keyframes float-up {
+  0% { transform: translateY(0) scale(1); opacity: 0.6; }
+  100% { transform: translateY(-50px) scale(0.2); opacity: 0; }
+}
+
+@keyframes rainbow-bg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0) rotate(-10deg); opacity: 0; }
+  70% { transform: scale(1.2) rotate(3deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes box-open {
+  0% { transform: scaleY(1); opacity: 1; }
+  100% { transform: scaleY(0) translateY(-20px); opacity: 0; }
+}
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0deg) translateX(0); }
+  20% { transform: rotate(-6deg) translateX(-3px); }
+  40% { transform: rotate(6deg) translateX(3px); }
+  60% { transform: rotate(-4deg) translateX(-2px); }
+  80% { transform: rotate(4deg) translateX(2px); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-14px); }
+}
+
+@keyframes text-rainbow {
+  0%   { color: #ff0080; }
+  16%  { color: #ff8800; }
+  33%  { color: #ffd700; }
+  50%  { color: #00cc44; }
+  66%  { color: #0088ff; }
+  83%  { color: #9900ff; }
+  100% { color: #ff0080; }
+}
+
+@keyframes bounce-in {
+  0% { transform: scale(0); }
+  60% { transform: scale(1.15); }
+  80% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+
+.animate-flicker {
+  animation: flicker 0.12s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-float-up {
+  animation: float-up 0.9s ease-out forwards;
+}
+
+.animate-rainbow-bg {
+  background: linear-gradient(270deg, #ff0080, #ff8800, #ffd700, #00cc44, #0088ff, #9900ff, #ff0080);
+  background-size: 400% 400%;
+  animation: rainbow-bg 4s ease infinite;
+}
+
+.animate-pop-in {
+  animation: pop-in 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.animate-box-open {
+  animation: box-open 0.35s ease-in forwards;
+  transform-origin: bottom center;
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-text-rainbow {
+  animation: text-rainbow 0.8s linear infinite;
+}
+
+.animate-bounce-in {
+  animation: bounce-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}

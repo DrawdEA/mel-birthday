@@ -1,0 +1,327 @@
+[00:00:16.940] Server  LOG     ✓ Ready in 10.9s
+[00:00:20.087] Server  LOG     ○ Compiling / ...
+[00:00:27.572] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:27.707] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="/mel-birth...">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="fredoka_9d0b6050-module__VA45Pq__variable font-[family-name:var(--font-fredoka)..."
+-                           data-new-gr-c-s-check-loaded="14.1277.0"
+-                           data-gr-ext-installed=""
+                          >
+                            ...
+                              <WelcomeScreen onStart={function Home[<WelcomeScreen>.onStart]}>
+                                <div className="animate-ra...">
+                                  <span>
+                                  <span>
+                                  <span>
+                                  <span>
+                                  <span>
+                                  <span>
+                                  <span>
+                                  <span>
+                                  <div className="relative z...">
+                                    <div>
+                                    <h1>
+                                    <p>
+                                    <button
+                                      onClick={function Home[<WelcomeScreen>.onStart]}
++                                     className={"mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10..."}
+-                                     className="mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 p..."
+                                      style={{animationDuration:"0.8s"}}
+                                    >
++                                     🎂 Open your gift!
+                                  ...
+                  ...
+
+[00:01:21.796] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:21.996] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="/mel-birth...">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+                    <Home params={Promise} searchParams={Promise}>
+                      <main className="min-h-scre...">
+                        <WelcomeScreen onStart={function Home[<WelcomeScreen>.onStart]}>
+                          <div className="animate-ra...">
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <div className="relative z...">
+                              <div>
+                              <h1>
+                              <p>
+                              <button
+                                onClick={function Home[<WelcomeScreen>.onStart]}
++                               className={"mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ..."}
+-                               className="mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ro..."
+                                style={{animationDuration:"0.8s"}}
+                              >
++                               🎂 Open your gift!
+                            ...
+                ...
+              ...
+
+[00:02:14.502] Server  LOG     ✓ Compiled in 167ms
+[00:03:13.789] Server  LOG     ✓ Compiled in 100ms
+[00:03:15.669] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:16.631] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="/mel-birth...">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+                    <Home params={Promise} searchParams={Promise}>
+                      <main className="min-h-scre...">
+                        <WelcomeScreen onStart={function Home[<WelcomeScreen>.onStart]}>
+                          <div className="animate-ra...">
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <div className="relative z...">
+                              <div>
+                              <h1>
+                              <p>
+                              <button
+                                onClick={function Home[<WelcomeScreen>.onStart]}
++                               className={"mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ..."}
+-                               className="mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ro..."
+                                style={{animationDuration:"0.8s"}}
+                              >
++                               🎂 Open your gift!
+                            ...
+                ...
+              ...
+
+[00:10:31.162] Server  LOG     ✓ Compiled in 336ms
+[00:10:33.030] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:33.772] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="/mel-birth...">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+                    <Home params={Promise} searchParams={Promise}>
+                      <main className="min-h-scre...">
+                        <WelcomeScreen onStart={function Home[<WelcomeScreen>.onStart]}>
+                          <div className="animate-ra...">
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <div className="relative z...">
+                              <div>
+                              <h1>
+                              <p>
+                              <button
+                                onClick={function Home[<WelcomeScreen>.onStart]}
++                               className={"mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ..."}
+-                               className="mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ro..."
+                                style={{animationDuration:"0.8s"}}
+                              >
++                               🎂 Open your gift!
+                            ...
+                ...
+              ...
+
+[00:10:37.618] Server  LOG     ✓ Compiled in 65ms
+[00:10:51.783] Server  LOG     ✓ Compiled in 260ms
+[00:10:54.092] Server  LOG     ✓ Compiled in 212ms
+[00:10:55.397] Server  LOG     ✓ Compiled in 270ms
+[00:11:00.834] Server  LOG     ✓ Compiled in 200ms
+[00:11:07.485] Server  LOG     ✓ Compiled in 228ms
+[00:12:50.598] Server  LOG     ✓ Compiled in 438ms
+[00:13:11.270] Server  LOG     ✓ Compiled in 100ms
+[00:13:23.815] Server  LOG     ✓ Compiled in 103ms
+[00:13:35.535] Server  LOG     ✓ Compiled in 350ms
+[00:13:51.227] Server  LOG     ✓ Compiled in 578ms
+[00:13:52.092] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:52.418] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="/mel-birth...">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+                    <Home params={Promise} searchParams={Promise}>
+                      <main className="min-h-scre...">
+                        <WelcomeScreen onStart={function Home[<WelcomeScreen>.onStart]}>
+                          <div className="animate-ra...">
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <div className="relative z...">
+                              <div>
+                              <h1>
+                              <p>
+                              <button
+                                onClick={function Home[<WelcomeScreen>.onStart]}
++                               className={"mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ..."}
+-                               className="mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ro..."
+                                style={{animationDuration:"0.8s"}}
+                              >
++                               🎂 Open your gift!
+                            ...
+                ...
+              ...
+
+[00:14:46.958] Server  LOG     ✓ Compiled in 140ms
+[00:14:48.338] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:48.446] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="/mel-birth...">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+                    <Home params={Promise} searchParams={Promise}>
+                      <main className="min-h-scre...">
+                        <WelcomeScreen onStart={function Home[<WelcomeScreen>.onStart]}>
+                          <div className="animate-ra...">
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <span>
+                            <div className="relative z...">
+                              <div>
+                              <h1>
+                              <p>
+                              <button
+                                onClick={function Home[<WelcomeScreen>.onStart]}
++                               className={"mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ..."}
+-                               className="mt-4 bg-white text-purple-600 font-black text-2xl md:text-3xl px-10 py-5 ro..."
+                                style={{animationDuration:"0.8s"}}
+                              >
++                               🎂 Open your gift!
+                            ...
+                ...
+              ...
+

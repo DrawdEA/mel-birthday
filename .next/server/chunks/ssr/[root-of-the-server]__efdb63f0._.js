@@ -1,0 +1,3 @@
+module.exports=[71983,a=>{a.v({className:"fredoka_9d0b6050-module__VA45Pq__className",variable:"fredoka_9d0b6050-module__VA45Pq__variable"})},62624,a=>{"use strict";var b=a.i(52413),c=a.i(71983);let d={className:c.default.className,style:{fontFamily:"'Fredoka', 'Fredoka Fallback'",fontStyle:"normal"}};function e({children:a}){return(0,b.jsx)("html",{lang:"en",children:(0,b.jsx)("body",{className:`${d.variable} font-[family-name:var(--font-fredoka)] antialiased`,children:a})})}null!=c.default.variable&&(d.variable=c.default.variable),a.s(["default",()=>e,"metadata",0,{title:"Happy Birthday Mel!! 🎂",description:"A special birthday gift just for you 🎉"}],62624)}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__efdb63f0._.js.map
